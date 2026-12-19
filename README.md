@@ -1,5 +1,7 @@
 # Stardew Cooking Optimizer
 
+**Try it: https://asvin-kumar.github.io/stardew-recipe-optimizer/**
+
 A web app that reads a [Stardew Valley](http://stardewvalley.net/) save file and works out which dishes to cook to get the most from the ingredients you own (inventories and chests), using only the recipes you have learned.
 
 It is solved exactly as an integer linear program with [HiGHS](https://highs.dev/). Everything runs in your browser; the save file is never uploaded.
