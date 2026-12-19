@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Stardew Cooking Optimizer. Open the optimizer.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a4a22"/>
+      <stop offset="1" stop-color="#4a2c12"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="200" rx="14" fill="url(#bg)"/>
+  <rect x="6" y="6" width="888" height="188" rx="10" fill="none" stroke="#e8c36a" stroke-width="2" opacity="0.7"/>
+  <text x="450" y="76" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="bold" fill="#fff3d1">Stardew Cooking Optimizer</text>
+  <text x="450" y="112" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#f0d9a8">Load your save and find the best dishes to cook from what you own</text>
+  <rect x="330" y="132" width="240" height="40" rx="20" fill="#f2b632"/>
+  <text x="450" y="159" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#3b2208">Open the optimizer →</text>
+</svg>
